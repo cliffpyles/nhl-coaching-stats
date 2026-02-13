@@ -1,0 +1,1 @@
+"""NHL Coaching Analytics API."""
