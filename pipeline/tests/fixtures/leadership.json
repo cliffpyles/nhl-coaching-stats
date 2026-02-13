@@ -1,0 +1,18 @@
+{
+  "data": [
+    {
+      "leaderName": "Coach One",
+      "leaderTeamId": 1,
+      "tenureStart": "2020-01-01",
+      "tenureEnd": "2023-06-30",
+      "role": "Head Coach"
+    },
+    {
+      "leaderName": "Coach Two",
+      "leaderTeamId": 2,
+      "tenureStart": "2021-07-01",
+      "tenureEnd": "2024-12-31",
+      "role": "Head Coach"
+    }
+  ]
+}
